@@ -78,6 +78,8 @@ Sharpen your architectural and implementation foundations:
 - 🧾 **Logging** – Contextual logs with Winston or similar tools
 - 📐 **Folder Structure** – Scalable project layout: routes, services, controllers, utils
 - 🧮 **Async Logic** – Mastery of async/await, Promise.all, error bubbling
+- ✍🏾 **API Documentation**: You should be able to document your API e.g Readme and Postman docs
+
 
 ---
 
