@@ -10,7 +10,7 @@ A structured weekly plan to develop strong backend engineering skills through pr
 | ---------------------- | ------------------------------------------------- |
 | **Monday - Tuesday**   | 🔧 Project Building & 🧠 DSA Training             |
 | **Wednesday - Friday** | 🔧 Project Building & 🧠 Backend Logic Training   |
-| **Saturday**           | 💻 TypeScript Exercise & 🧱 Backend Core Concepts |
+| **Saturday**           | 💻 TypeScript and markdown Exercise & 🧱 Backend Core Concepts |
 
 ---
 
