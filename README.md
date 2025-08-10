@@ -6,11 +6,11 @@ A structured weekly plan to develop strong backend engineering skills through pr
 
 ## 🗓️ Weekly Schedule Overview
 
-| **Day**                | **Focus**                                         |
-| ---------------------- | ------------------------------------------------- |
-| **Monday - Tuesday**   | 🔧 Project Building & 🧠 DSA Training             |
-| **Wednesday - Friday** | 🔧 Project Building & 🧠 Backend Logic Training   |
-| **Saturday**           | 💻 TypeScript and markdown Exercise & 🧱 Backend Core Concepts |
+| **Day**                | **Focus**                                                                              |
+| ---------------------- | -------------------------------------------------------------------------------------- |
+| **Monday - Tuesday**   | 🔧 Project Building & 🧠 DSA Training                                                  |
+| **Wednesday - Friday** | 🔧 Project Building & 🧠 Backend Logic Training                                        |
+| **Saturday**           | 💻 TypeScript Exercise, markdown Exercise, 🧱 Backend Core Concepts & Project Building |
 
 ---
 
@@ -84,78 +84,95 @@ Sharpen your architectural and implementation foundations:
 
 ## 🔹 TypeScript Concepts (Saturday Focus)
 
-### 1. Variables & Data Types  
-- Use `let` and `const` for variable declarations.  
-- Understand type annotations for primitives: `number`, `string`, `boolean`.  
-- Explore union types, `any`, `unknown`, `null`, `undefined`, and literal types (`'success'`, `42`, etc.).  
+### 1. Variables & Data Types
 
-### 2. Operators  
-- Master arithmetic, comparison, logical, and bitwise operators.  
-- Benefit from strict type checking enforced by the TypeScript compiler.  
+- Use `let` and `const` for variable declarations.
+- Understand type annotations for primitives: `number`, `string`, `boolean`.
+- Explore union types, `any`, `unknown`, `null`, `undefined`, and literal types (`'success'`, `42`, etc.).
 
-### 3. Functions & Scope  
-- Understand typed function parameters and return types.  
-- Use arrow functions and closures with type safety.  
-- Learn function overloading for complex logic.  
+### 2. Operators
 
-### 4. Control Flow  
-- Use control structures: `if`, `else`, `switch`, loops (`for`, `while`, `do...while`).  
-- Apply type guards like `typeof`, `instanceof`, and custom user-defined guards for safe branching.  
+- Master arithmetic, comparison, logical, and bitwise operators.
+- Benefit from strict type checking enforced by the TypeScript compiler.
 
-### 5. Arrays & Iteration  
-- Type arrays explicitly (e.g., `number[]`, `Array<string>`).  
-- Use array methods: `map`, `filter`, `reduce`.  
-- Work with tuples for fixed-size, heterogeneous collections.  
-- Use `readonly` arrays for immutability.  
+### 3. Functions & Scope
 
-### 6. Objects & Interfaces  
-- Define object shapes with `interfaces` and `type` aliases.  
-- Use optional chaining (`?.`) and nullish coalescing (`??`) for safer property access.  
+- Understand typed function parameters and return types.
+- Use arrow functions and closures with type safety.
+- Learn function overloading for complex logic.
 
-### 7. Recursion  
-- Implement recursion with typed functions.  
-- Solve algorithmic problems and sequential data processing recursively.  
+### 4. Control Flow
 
-### 8. ES6+ Features with TypeScript Enhancements  
-- Use destructuring, template literals, spread/rest operators.  
-- Leverage TypeScript features: `const enum`, literal unions, `as const` assertions.  
+- Use control structures: `if`, `else`, `switch`, loops (`for`, `while`, `do...while`).
+- Apply type guards like `typeof`, `instanceof`, and custom user-defined guards for safe branching.
 
-### 9. Asynchronous Programming  
-- Use typed `Promise<T>` for async operations.  
-- Combine `async/await` with error handling via `try/catch`.  
-- Apply concurrency controls and patterns safely.  
+### 5. Arrays & Iteration
 
-### 10. Modules & File Imports  
-- Use ES modules (`import`/`export`) and CommonJS syntax.  
-- Configure module resolution with `tsconfig.json`.  
+- Type arrays explicitly (e.g., `number[]`, `Array<string>`).
+- Use array methods: `map`, `filter`, `reduce`.
+- Work with tuples for fixed-size, heterogeneous collections.
+- Use `readonly` arrays for immutability.
+
+### 6. Objects & Interfaces
+
+- Define object shapes with `interfaces` and `type` aliases.
+- Use optional chaining (`?.`) and nullish coalescing (`??`) for safer property access.
+
+### 7. Recursion
+
+- Implement recursion with typed functions.
+- Solve algorithmic problems and sequential data processing recursively.
+
+### 8. ES6+ Features with TypeScript Enhancements
+
+- Use destructuring, template literals, spread/rest operators.
+- Leverage TypeScript features: `const enum`, literal unions, `as const` assertions.
+
+### 9. Asynchronous Programming
+
+- Use typed `Promise<T>` for async operations.
+- Combine `async/await` with error handling via `try/catch`.
+- Apply concurrency controls and patterns safely.
+
+### 10. Modules & File Imports
+
+- Use ES modules (`import`/`export`) and CommonJS syntax.
+- Configure module resolution with `tsconfig.json`.
 
 ---
 
-### 🔧 TypeScript for Backend Logic  
+### 🔧 TypeScript for Backend Logic
 
-### 11. Date & Time Manipulation  
-- Handle timestamps, durations, and formatting.  
-- Use standard APIs and external libraries with TypeScript support (e.g., Day.js, date-fns).  
+### 11. Date & Time Manipulation
 
-### 12. Deep Copying & Object Mutation  
-- Understand shallow vs. deep copying semantics.  
-- Use `readonly` types to enforce immutability.  
+- Handle timestamps, durations, and formatting.
+- Use standard APIs and external libraries with TypeScript support (e.g., Day.js, date-fns).
 
-### 13. Object Manipulation & Utility Types  
-- Use utility types: `Partial<T>`, `Required<T>`, `Pick<T, K>`, `Omit<T, K>`.  
-- Modify nested data structures safely with type constraints.  
+### 12. Deep Copying & Object Mutation
 
-### 14. Event Loop & Async Execution  
-- Optimize async code with `Promise.all` and concurrency techniques.  
-- Understand the event loop and microtasks/macrotasks with typings.  
+- Understand shallow vs. deep copying semantics.
+- Use `readonly` types to enforce immutability.
 
-### 15. Object-Oriented Programming (OOP)  
-- Use classes, interfaces, inheritance for backend design.  
-- Apply access modifiers: `public`, `private`, `protected`.  
+### 13. Object Manipulation & Utility Types
 
-### 16. File System (Node.js with TypeScript)  
-- Use the Node.js `fs` module with appropriate typings.  
+- Use utility types: `Partial<T>`, `Required<T>`, `Pick<T, K>`, `Omit<T, K>`.
+- Modify nested data structures safely with type constraints.
+
+### 14. Event Loop & Async Execution
+
+- Optimize async code with `Promise.all` and concurrency techniques.
+- Understand the event loop and microtasks/macrotasks with typings.
+
+### 15. Object-Oriented Programming (OOP)
+
+- Use classes, interfaces, inheritance for backend design.
+- Apply access modifiers: `public`, `private`, `protected`.
+
+### 16. File System (Node.js with TypeScript)
+
+- Use the Node.js `fs` module with appropriate typings.
 - Manage file operations and asynchronous APIs in TypeScript.
+
 ---
 
 > ✅ Stick to this routine weekly, and track your growth across DSA fluency, backend implementation confidence, and real-world API design mastery.
