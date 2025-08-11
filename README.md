@@ -15,9 +15,9 @@ A structured weekly plan to develop strong backend engineering skills through pr
 ### Time allocation
 
 Project building: Monday - Friday: 7 hours, Saturday=> 4 hours<br>
-DSA, TypeScript & Backend logic training=> 2 hours<br>
+DSA & Backend logic training=> 2 hours<br>
 Backend Core concepts=> 3 hours<br>
-markdown exercise=> 1 hour
+markdown, TypeScript exercise=> 1 hour
 
 ---
 
