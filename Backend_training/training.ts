@@ -153,7 +153,7 @@ const multiplied = multiplyNumbers(number1, number2);
 
 console.log(`Sum: ${addition}`);
 console.log(`Product: ${multiplied}`);
-*/
+
 
 // Backend core concept training (entry file "app.js")
 import dotenv from "dotenv";
@@ -227,4 +227,69 @@ export default (
   return (req: Request, res: Response, next: NextFunction) => {
     fn(req, res, next).catch(next);
   };
+};
+*/
+//AppError handler
+class AppError extends Error {
+  statusCode: number;
+  status: "fail" | "error";
+  isOperational: boolean;
+
+  constructor(statusCode: number, message: string) {
+    super(message);
+
+    (this.statusCode = statusCode),
+      (this.status = statusCode.toString().startsWith("4") ? "fail" : "error");
+    this.isOperational = true;
+
+    Error.captureStackTrace(this, this.constructor);
+  }
+}
+
+//Global error handler
+interface ErrorStr extends Error {
+  statusCode?: number;
+  status?: "fail" | "error";
+  isOperational: boolean;
+}
+
+const sendErrorDev = (res: Response, error: ErrorStr) => {
+  res.status(error.statusCode).json({
+    status: error.status,
+    message: error.message,
+    error,
+    stack: error.stack,
+  });
+};
+
+const sendErrorProd = (res: Response, error: ErrorStr) => {
+  res.status(error.statusCode).json({
+    status: error.status,
+    message: error.message,
+  });
+};
+
+// Preserve prototype for instanceof checks
+function cloneError(err: ErrorStr): ErrorStr {
+  const cloned = Object.create(Object.getPrototypeOf(err));
+  Object.assign(cloned, err);
+  return cloned;
+}
+
+export default (
+  err: ErrorStr,
+  req: Request,
+  res: Response,
+  next: NextFunction
+) => {
+  const error = cloneError(err);
+
+  error.statusCode = err.statusCode ?? 500;
+  error.status = err.status ?? "fail";
+
+  if (process.env.NODE_ENV === "development") {
+    sendErrorDev(res, error);
+  } else {
+    sendErrorProd(res, error);
+  }
 };
