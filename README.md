@@ -2,7 +2,7 @@
 
 A structured weekly plan to develop strong backend engineering skills through projects, foundational concepts, data structure training, and backend-specific TypeScript mastery. The goal is to simulate real-world backend engineering challenges, improve logical implementation, and build production-ready systems.
 
----
+----
 
 ## 🗓️ Weekly Schedule Overview
 
