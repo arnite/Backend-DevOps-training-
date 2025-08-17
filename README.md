@@ -19,7 +19,7 @@ A structured weekly plan to develop strong backend engineering skills through pr
 >
 > DSA & Backend logic training=> 2 hours each<br>
 >
-> markdown, Backend Core concepts & TypeScript exercise=> 1 hour each<br>
+> markdown: 30 mins, Core concepts: 1hr 30 mins & TypeScript: 1hr<br>
 >
 > DevOps training => 6 hours
 
