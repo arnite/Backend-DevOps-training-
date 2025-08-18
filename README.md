@@ -3,6 +3,28 @@
 A structured weekly plan to develop strong backend engineering skills through projects, foundational concepts, data structure training, and backend-specific TypeScript mastery. The goal is to simulate real-world backend engineering challenges, improve logical implementation, and build production-ready systems.
 
 ----
+## 🗓️ Temporal Weekly Schedule 
+
+| **Day**                  | **Focus**                                                                                 |
+| ------------------------ | ----------------------------------------------------------------------------------------- |
+| **Monday**     | 🧠 DSA Training & 🔧 Project Building                                                     |
+| **Tuesday - Thursday** | 🧠 Backend Logic Training & 🔧 Project Building                                           |
+| **Friday**               | 💻 TypeScript Exercise,  |
+| **Saturday**             | markdown Exercise, 🧱 Backend Core Concepts & 🔧 Project Building                                                                     |
+
+### Temporal Time allocation
+
+> Project building: 7hrs
+>
+> DSA & Backend logic training=> 2 hours each<br>
+>
+> markdown: 30 mins, Core concepts: 1hr 30 mins & TypeScript: 2hr<br>
+>
+
+---
+
+
+
 
 ## 🗓️ Weekly Schedule Overview
 
