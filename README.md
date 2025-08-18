@@ -20,6 +20,8 @@ A structured weekly plan to develop strong backend engineering skills through pr
 >
 > markdown: 30 mins, Core concepts: 1hr 30 mins & TypeScript: 2hr<br>
 >
+> 
+> Note: This timetable will be valid until Uncle Percy sends ₦150,000 capital which you can then use for VPS renting for DevOps training and Freelance Capital.
 
 ---
 
