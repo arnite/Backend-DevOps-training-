@@ -2,15 +2,16 @@
 
 A structured weekly plan to develop strong backend engineering skills through projects, foundational concepts, data structure training, and backend-specific TypeScript mastery. The goal is to simulate real-world backend engineering challenges, improve logical implementation, and build production-ready systems.
 
-----
-## 🗓️ Temporal Weekly Schedule 
+---
 
-| **Day**                  | **Focus**                                                                                 |
-| ------------------------ | ----------------------------------------------------------------------------------------- |
-| **Monday**     | 🧠 DSA Training &  Project Building                                                     |
-| **Tuesday - Thursday** | 🧠 Backend Logic Training &  Project Building                                           |
-| **Friday**               | 💻 TypeScript Exercise & Project Building|
-| **Saturday**             | Markdown Exercise, 🧱 Backend Core Concepts &  Project Building                                                                     |
+## 🗓️ Temporal Weekly Schedule
+
+| **Day**                | **Focus**                                                      |
+| ---------------------- | -------------------------------------------------------------- |
+| **Monday**             | 🧠 DSA Training & Project Building                             |
+| **Tuesday - Thursday** | 🧠 Backend Logic Training & Project Building                   |
+| **Friday**             | 💻 TypeScript Exercise & Project Building                      |
+| **Saturday**           | Markdown Exercise, 🧱 Backend Core Concepts & Project Building |
 
 ### Temporal Time allocation
 
@@ -20,22 +21,18 @@ A structured weekly plan to develop strong backend engineering skills through pr
 >
 > markdown: 30 mins, Core concepts: 1hr 30 mins & TypeScript: 2hr<br>
 >
-> 
 > Note: This timetable will be valid until Uncle Percy sends ₦150,000 capital which you can then use for VPS renting for DevOps training and Freelance Capital.
 
 ---
 
+## 🗓️ Main Weekly Training
 
-
-
-## 🗓️ Main Weekly Training 
-
-| **Day**                  | **Focus**                                                                                 |
-| ------------------------ | ----------------------------------------------------------------------------------------- |
-| **Monday**     | 🧠 DSA Training & 🔧 Project Building                                                     |
+| **Day**                 | **Focus**                                                                                 |
+| ----------------------- | ----------------------------------------------------------------------------------------- |
+| **Monday**              | 🧠 DSA Training & 🔧 Project Building                                                     |
 | **Tuesday - Wednesday** | 🧠 Backend Logic Training & 🔧 Project Building                                           |
-| **Thursday**               | 💻 TypeScript Exercise, markdown Exercise, 🧱 Backend Core Concepts & 🔧 Project Building |
-| **Friday - Saturday**             | 👷🏾‍♀️ DevOps Training                                                                        |
+| **Thursday**            | 💻 TypeScript Exercise, markdown Exercise, 🧱 Backend Core Concepts & 🔧 Project Building |
+| **Friday - Saturday**   | 👷🏾‍♀️ DevOps Training                                                                        |
 
 ### Time allocation
 
