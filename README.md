@@ -23,7 +23,7 @@ A structured weekly plan to develop strong backend engineering skills through pr
 >
 > markdown: 30 mins, Core concepts: 1hr 30 mins & TypeScript: 1hr, Python & bash: 1hr each<br>
 >
-> DevOps training => 6 hours
+> DevOps training => 4 hours
 
 ---
 
