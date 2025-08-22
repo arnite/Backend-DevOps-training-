@@ -4,7 +4,6 @@ A structured weekly plan to develop strong backend engineering skills through pr
 
 ---
 
----
 
 ## 🗓️ Main Weekly Training
 
