@@ -16,17 +16,17 @@ A structured weekly plan to develop strong backend engineering skills through pr
 
 ### Time allocation
 
-> Note: Each training day is structured for a >total of 9 hours (learning + project building).
+> Note: Each training day is structured for a total of 9 hours (learning + project building).
 >
-> Project building is non-negotiable and reinforces >daily training focus.
+> Project building is non-negotiable and reinforces daily training focus.
 >
-> If a freelance/paid project is available, project >hours are dedicated fully to that work.
+> If a freelance/paid project is available, project hours are dedicated fully to that work.
 >
 > If working on a practice project instead:
 >
-> On backend days, practice projects are >backend-focused.
+> On backend days, practice projects are backend-focused.
 >
-> On DevOps days, practice projects are >DevOps-focused.
+> On DevOps days, practice projects are DevOps-focused.
 >
 > DSA & Backend logic training=> 2 hours each<br>
 >
