@@ -28,6 +28,7 @@ A structured weekly plan to develop strong backend engineering skills through pr
 > On backend days, practice projects are backend-focused.
 >
 > On DevOps days, practice projects are DevOps-focused.
+> I have AI tutor prompts for each training type (Backend & DevOps) stored in my Google Notes — I must remember to use them consistently for guided practice.
 >
 >
 > **Time allocation:** <br/>
