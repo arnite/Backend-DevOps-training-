@@ -16,6 +16,19 @@ A structured weekly plan to develop strong backend engineering skills through pr
 
 ### Time allocation
 
+> **Training Goal:** <br/>
+>
+> Reach Expert level in Backend Engineering.
+>
+> Reach Intermediate level in DevOps, using it as a supporting skillset.
+> 
+> 
+> **Career Direction:** <br/>
+> 
+> When applying for gigs, I should primarily apply for backend roles.
+> 
+> DevOps should act as a complementary strength to make me more versatile but not the main focus.
+> 
 > **Note:** <br/>
 >Each training day is structured for a total of 9 hours (learning + project building).
 >
