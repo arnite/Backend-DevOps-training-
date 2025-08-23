@@ -11,8 +11,8 @@ A structured weekly plan to develop strong backend engineering skills through pr
 | **Monday**              | 🧠 DSA Training                                                   |
 | **Tuesday - Wednesday** | 🧠 Backend Logic Training                                           |
 | **Thursday**            | 💻 TypeScript Exercise, markdown Exercise, 🧱 Backend Core Concepts |
-| **Friday**              | Python & 👷🏾‍♀️ DevOps project Training                                                                    |
-| **Saturday**            | 👷🏾‍♀️ DevOps project & Bash training                                                                      |
+| **Friday**              | Python & 👷🏾‍♀️ DevOps study                                                                    |
+| **Saturday**            | 👷🏾‍♀️ DevOps & Bash study                                                                      |
 
 ### Time allocation
 
@@ -22,7 +22,7 @@ A structured weekly plan to develop strong backend engineering skills through pr
 >
 > markdown: 30 mins, Core concepts: 1hr 30 mins & TypeScript: 1hr, Python & bash: 1hr each<br>
 >
-> DevOps project=> 3 hours
+> DevOps study=> 3 hours
 
 ---
 
