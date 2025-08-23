@@ -16,7 +16,8 @@ A structured weekly plan to develop strong backend engineering skills through pr
 
 ### Time allocation
 
-> Note: Each training day is structured for a total of 9 hours (learning + project building).
+> Note: 
+>Each training day is structured for a total of 9 hours (learning + project building).
 >
 > Project building is non-negotiable and reinforces daily training focus.
 >
@@ -28,6 +29,8 @@ A structured weekly plan to develop strong backend engineering skills through pr
 >
 > On DevOps days, practice projects are DevOps-focused.
 >
+>
+> Time allocation:
 > DSA & Backend logic training=> 2 hours each<br>
 >
 > markdown: 30 mins, Core concepts: 1hr 30 mins & TypeScript: 1hr, Python & bash: 1hr each<br>
