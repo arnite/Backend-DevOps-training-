@@ -8,21 +8,21 @@ A structured weekly plan to develop strong backend engineering skills through pr
 
 | **Day**                 | **Focus**                                                                                      |
 | ----------------------- | ---------------------------------------------------------------------------------------------- |
-| **Monday**              | 🧠 DSA Training & Backend Project Building                                                     |
-| **Tuesday - Wednesday** | 🧠 Backend Logic Training & Backend Project Building                                           |
-| **Thursday**            | 💻 TypeScript Exercise, markdown Exercise, 🧱 Backend Core Concepts & Backend Project Building |
-| **Friday**              | Python & 👷🏾‍♀️ DevOps Training                                                                    |
-| **Saturday**            | 👷🏾‍♀️ DevOps & Bash training                                                                      |
+| **Monday**              | 🧠 DSA Training                                                   |
+| **Tuesday - Wednesday** | 🧠 Backend Logic Training                                           |
+| **Thursday**            | 💻 TypeScript Exercise, markdown Exercise, 🧱 Backend Core Concepts |
+| **Friday**              | Python & 👷🏾‍♀️ DevOps project Training                                                                    |
+| **Saturday**            | 👷🏾‍♀️ DevOps project & Bash training                                                                      |
 
 ### Time allocation
 
-> Project building: Monday - Friday: 7 hours, Saturday=> 6 hours<br>
+> Note: This training are to be accomplied with project building daily, it could be Paid project or practice project
 >
 > DSA & Backend logic training=> 2 hours each<br>
 >
 > markdown: 30 mins, Core concepts: 1hr 30 mins & TypeScript: 1hr, Python & bash: 1hr each<br>
 >
-> DevOps training => 4 hours
+> DevOps project=> 3 hours
 
 ---
 
