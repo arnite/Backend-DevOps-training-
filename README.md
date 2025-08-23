@@ -16,7 +16,7 @@ A structured weekly plan to develop strong backend engineering skills through pr
 
 ### Time allocation
 
-> Note: <br/>
+> **Note:** <br/>
 >Each training day is structured for a total of 9 hours (learning + project building).
 >
 > Project building is non-negotiable and reinforces daily training focus.
