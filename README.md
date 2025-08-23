@@ -30,6 +30,8 @@ A structured weekly plan to develop strong backend engineering skills through pr
 > On DevOps days, practice projects are DevOps-focused.
 >
 >
+>
+>
 > **Time allocation:** <br/>
 > DSA & Backend logic training=> 2 hours each<br>
 >
