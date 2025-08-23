@@ -30,7 +30,7 @@ A structured weekly plan to develop strong backend engineering skills through pr
 > On DevOps days, practice projects are DevOps-focused.
 >
 >
-> Time allocation: <br/>
+> **Time allocation:** <br/>
 > DSA & Backend logic training=> 2 hours each<br>
 >
 > markdown: 30 mins, Core concepts: 1hr 30 mins & TypeScript: 1hr, Python & bash: 1hr each<br>
