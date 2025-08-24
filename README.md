@@ -1,10 +1,10 @@
-# 📘 Backend Engineering Weekly Training Plan
+# Backend Engineering Training Program 
 
 A structured weekly plan to develop strong backend engineering skills through projects, foundational concepts, data structure training, and backend-specific TypeScript mastery. The goal is to simulate real-world backend engineering challenges, improve logical implementation, and build production-ready systems.
 
 ---
 
-## 🗓️ Main Weekly Training
+## 🗓️ Training schedule 
 
 | **Day**                 | **Focus**                                                                                      |
 | ----------------------- | ---------------------------------------------------------------------------------------------- |
@@ -54,13 +54,13 @@ A structured weekly plan to develop strong backend engineering skills through pr
 
 ---
 
-# 🛠️ DevOps Engineering Weekly Training Plan
+# DevOps Engineering Training Plan
 
 A structured weekly training routine for developing practical DevOps skills — including deployment, automation, monitoring, infrastructure, and scripting. The focus is on mastering tools and workflows used in real-world production environments.
 
 ---
 
-## 🗓️ DevOps training program 
+## 🗓️ Training Schedule 
 
 | **Day**                | **Focus**                                                                                                                                                                                                                                                                                      |
 | ---------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
